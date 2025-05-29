@@ -1,4 +1,4 @@
-## This is because the only files downloaded from the zenodo package are x.npy and y.pkl, which are intermediates that have been processed and spliced together from certain raw tables. In order to reproduce it, I had to go back and analyze those original tables again.(https://github.com/qiaoliuhub/drug_combination/tree/master/data)
+### This is because the only files downloaded from the zenodo package are x.npy and y.pkl, which are intermediates that have been processed and spliced together from certain raw tables. In order to reproduce it, I had to go back and analyze those original tables again.(https://github.com/qiaoliuhub/drug_combination/tree/master/data)
 
 ### 1. Drug–target binary matrix：Original drug × EntrezID binary target matrix. Path: chemicals/combine_drug_target_matrix.csv
 ### 2. RWR network propagation results: Random walk with restart (α=0.5) results (2401-dimensional, without mean centering). Path: chemicals/random_walk_simulated_result_matrix_2401_0.5_norm_36_whole_network_no_mean
