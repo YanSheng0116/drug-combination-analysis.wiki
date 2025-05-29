@@ -20,3 +20,18 @@ Path: synergy_score/synergy_score.csv
 Path: synergy_score/X.npy & synergy_score/y.pkl
 
 
+***
+
+1. Read combine_drug_target_matrix.csv
+
+2. Use string_network for RWR，comparing outcomes with random_walk_simulated_result_matrix_2401_0.5_…
+
+3. Load dependency：new_gene_dependencies_35.csv
+
+4. Load experession：processed_expression_raw_norm
+
+5. Align genes：genes_2401_df.csv
+
+6. Splice [drugA, drugB, cell_line]，labels from synergy_score.csv
+
+7. Feed into Transformer to train
