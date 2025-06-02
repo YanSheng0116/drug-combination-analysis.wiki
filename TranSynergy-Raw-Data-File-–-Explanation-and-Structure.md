@@ -17,12 +17,13 @@
 
 2. Use STRING network in string_network to perform RWR and extract feature matrix.
 
-3. Align gene features using `genes_2401_df.csv`.
+3. Load dependency：`new_gene_dependencies_35.csv`
 
-4. Load gene dependency data (`new_gene_dependencies_35.csv`).
+4. Load experession：`processed_expression_raw_norm`
 
-5. Load gene expression matrix (`processed_expression_raw_norm`).
+5. Align genes：`genes_2401_df.csv`
 
-6. Merge all features and link to synergy labels from `synergy_score.csv`.
+6. Splice [drugA, drugB, cell_line]，labels from `synergy_score.csv`
 
+7. Feed into Transformer to train
 
